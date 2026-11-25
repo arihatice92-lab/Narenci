@@ -1,25 +1,18 @@
-# Eduleb - Education HTML Template
-#### Preview
+# Narenci – Sanat Galerisi & Atölye Platformu
 
- - [Demo](https://themewagon.github.io/eduleb/)
+Kocaeli Üniversitesi BSM · TBL303 Web Tasarımı dersi şablon tabanlı web sitesi projesi.
 
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/eduleb/)
+- Tasarım: Hatice ARI (241307071)
+- Şablon: **Eduleb – Education HTML Template** (Bestwpware, MIT lisansı) – <https://themewagon.com/themes/eduleb/>
+- Sektör: Sanat galerisi + eğitim/atölye platformu (resim, seramik, heykel)
 
-## Getting Started
+## Yapı
+- `src/pages`, `src/partials`, `src/data`: kaynak sayfalar, header/footer ve JSON veriler
+- `python3 build.py`: kaynaklardan kök dizindeki HTML sayfalarını üretir
+- `admin/`: sunucu kodu gerektirmeyen yönetim paneli arayüzleri (veri girişi örnek/demodur)
+- `assets/ekler/`: duyuru ek dosyaları (PDF, Word, görsel)
 
-1. Clone Repository
-```
-git clone https://github.com/themewagon/eduleb.git
-```
+Site ve içindeki iletişim bilgileri örnektir; form gerçek e-posta göndermez.
 
-## Author 
-```
-Design and code is completely written by Bestwpware and development team. 
-```
-
-## License
-
- - Design and Code is Copyright &copy; <a href="https://bestwpware.com/" target="_blank">Bestwpware</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+## Lisans
+Şablonun tasarımı ve kodu © Bestwpware, MIT lisanslıdır.

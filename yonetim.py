@@ -41,7 +41,7 @@ def duyuru_satirlari():
     out = []
     for d in sorted(yukle("duyurular.json"), key=lambda x: x["tarih"], reverse=True):
         kayit = {"baslik": d["baslik"], "etiket": d["etiket"], "tarih": d["tarih"], "ozet": d["ozet"], "icerik": "\n\n".join(d["icerik"])}
-        out.append(f'<tr data-kayit="{_kayit(kayit)}" data-ad="{esc(d["baslik"])}"><td>{tarih(d["tarih"])}</td><td><strong>{esc(d["baslik"])}</strong></td>'
+        out.append(f'<tr data-kayit="{_kayit(kayit)}" data-ad="{esc(d["baslik"])}"><td>{tarih(d["tarih"])}</td><td><strong>{esc(d["baslik"])}</strong>{(" <small>· " + str(len(d["ekler"])) + " ek dosya</small>") if d.get("ekler") else ""}</td>'
                    f'<td><span class="rozet">{esc(d["etiket"])}</span></td><td><span class="rozet yesil">Yayında</span></td>{_eylem()}</tr>')
     return "\n".join(out)
 

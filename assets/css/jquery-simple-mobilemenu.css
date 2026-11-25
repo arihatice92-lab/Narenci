@@ -154,7 +154,7 @@ body.mmactive {
 .sm_menu_outer.accordion .mobile_menu li.hasChild>a::before {
   position: absolute;
   content: '';
-  background: url("../images/next.png") no-repeat scroll 50% center / 60% auto;
+  background: url("../img/next.png") no-repeat scroll 50% center / 60% auto;
   right: 0;
   top: 20px;
   width: 40px;

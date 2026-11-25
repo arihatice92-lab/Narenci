@@ -6,7 +6,7 @@ Header/footer/menü tek yerden (burada ve src/partials altında) yönetilir.
 src/pages/<ad>.html dosyasının başındaki  ---  bloğu: title, description.
 Menüde olup src/pages'te karşılığı olmayan sayfalar için 'hazırlanıyor' sayfası üretilir.
 """
-import re, pathlib, html, json, datetime, sys
+import re, pathlib, html, json, datetime, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import uretici, yonetim
 
@@ -19,10 +19,15 @@ SITE = {
     "address": "Alemdar Mah. Sanat Sk. No:12, İzmit / Kocaeli",
     "phone": "+90 262 000 00 00",
     "phone_href": "+902620000000",
-    "email": "iletisim@narenci.example",
+    "email": "iletisim@narenci.com",       # örnek adres: sitenin adına göre; gerçek alan adı alınırsa burada değişir
+    "instagram": "https://www.instagram.com/narenci.galeri",   # örnek hesaplar: gerçek hesap adlarıyla değiştir
+    "facebook": "https://www.facebook.com/narenci.galeri",
+    "twitter": "https://x.com/narencigaleri",
+    "youtube": "https://www.youtube.com/@narencigaleri",
+    "map_q": "Alemdar Mah. Sanat Sk. No:12, İzmit / Kocaeli",   # harita bu adresi işaretler
     "year": "2026",
-    "designer": "Hatice ARI",                    
-    "student_no": "241307071",               
+    "designer": "Hatice ARI",                    # <-- kendi adınla değiştir
+    "student_no": "241307071",                # <-- kendi numaranla değiştir
 }
 
 # (başlık, dosya, [alt menüler])
@@ -33,7 +38,7 @@ MENU = [
     ("Hakkımızda", "hakkimizda.html", None),
     ("Misyon-Vizyon", "misyon-vizyon.html", None),
     ("Duyurular", "duyurular.html", None),
-    ("İstatistikler", "rakamlarla-narenci.html", None),
+    ("Rakamlarla", "rakamlarla-narenci.html", None),
     ("İletişim", "iletisim.html", None),
 ]
 # Menüde olmayan ama sitede olacak sayfalar (yoksa 'hazırlanıyor' üretilir)
@@ -43,6 +48,24 @@ AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","
 
 def tablo_satirlari(v, son=""):
     return "".join(f"<tr><th scope=\"row\">{html.escape(e)}</th><td>{son}{d:,}".replace(",", ".") + "</td></tr>" for e, d in zip(v["etiketler"], v["degerler"]))
+
+SITE["map_q_url"] = urllib.parse.quote(SITE["map_q"])
+TUR_ETIKET = {"pdf": "PDF", "docx": "Word", "doc": "Word", "png": "Görsel", "jpg": "Görsel", "jpeg": "Görsel", "webp": "Görsel"}
+
+def ek_listesi(d, root):
+    """Duyuru eklerini (PDF / Word / görsel) modal içinde gösterir."""
+    ekler = d.get("ekler") or []
+    if not ekler:
+        return ""
+    gorseller = [e for e in ekler if e["tur"] in ("png", "jpg", "jpeg", "webp")]
+    onizleme = "".join(
+        f'<figure class="duyuru-ek-gorsel"><img src="{root}assets/ekler/{e["dosya"]}" alt="{html.escape(e["ad"])}" loading="lazy">'
+        f'<figcaption>{html.escape(e["ad"])}</figcaption></figure>' for e in gorseller)
+    liste = "".join(
+        f'<li><a class="duyuru-ek" href="{root}assets/ekler/{e["dosya"]}" target="_blank" rel="noopener" download>'
+        f'<span class="ek-tur ek-{e["tur"]}">{TUR_ETIKET.get(e["tur"], e["tur"].upper())}</span>'
+        f'<span class="ek-ad">{html.escape(e["ad"])}</span><small>{e["boyut"]}</small></a></li>' for e in ekler)
+    return (f'<div class="duyuru-ekler"><h3>Ekler</h3>{onizleme}<ul>{liste}</ul></div>')
 
 def load(name):
     return json.loads((SRC / "data" / name).read_text(encoding="utf8"))
@@ -60,7 +83,9 @@ def duyuru_satirlari(items):
             f'<span class="duyuru-tarih"><b>{t.day}</b><small>{AYLAR[t.month-1][:3]} {t.year}</small></span>'
             f'<span class="duyuru-govde"><span class="duyuru-etiket">{html.escape(d["etiket"])}</span>'
             f'<span class="duyuru-baslik">{html.escape(d["baslik"])}</span>'
-            f'<span class="duyuru-ozet">{html.escape(d["ozet"])}</span></span>'
+            f'<span class="duyuru-ozet">{html.escape(d["ozet"])}</span>'
+            + (f'<span class="duyuru-ek-rozet">Ek: {", ".join(sorted({TUR_ETIKET.get(e["tur"], e["tur"].upper()) for e in d["ekler"]}))}</span>' if d.get("ekler") else "") +
+            '</span>'
             f'<span class="duyuru-git" aria-hidden="true">Oku &rarr;</span></button></li>')
     return "\n".join(out)
 
@@ -75,7 +100,7 @@ def duyuru_modallari(items, root):
 <h2 class="modal-title" id="duyuru-{d["id"]}-baslik">{html.escape(d["baslik"])}</h2>
 <p class="duyuru-meta">{t.day} {AYLAR[t.month-1]} {t.year}</p></div>
 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
-<div class="modal-body">{govde}</div>
+<div class="modal-body">{govde}{ek_listesi(d, root)}</div>
 <div class="modal-footer"><a class="btn-outline-sanat" href="{root}duyurular.html">Tüm duyurular</a>
 <button type="button" class="btn_one" data-bs-dismiss="modal">Kapat</button></div>
 </div></div></div>''')
@@ -91,9 +116,9 @@ def slider_html(root):
         oz = "".join(f"<div><dt>{html.escape(k)}</dt><dd>{html.escape(v)}</dd></div>" for k, v in it["ozellikler"])
         slides.append(f'''<div class="carousel-item{act}"><div class="container"><div class="row align-items-center">
 <div class="col-lg-6 order-2 order-lg-1 vitrin-metin"><span class="section-kicker">{html.escape(it["tur"])}</span>
-<h2>{html.escape(it["baslik"])}</h2><p>{html.escape(it["aciklama"])}</p><dl class="vitrin-ozellik">{oz}</dl>
+<h2><a class="vitrin-baslik-link" href="{root}{it["href"]}">{html.escape(it["baslik"])}</a></h2><p>{html.escape(it["aciklama"])}</p><dl class="vitrin-ozellik">{oz}</dl>
 <a href="{root}{it["href"]}" class="btn_one">{html.escape(it["buton"])}</a></div>
-<div class="col-lg-6 order-1 order-lg-2"><img class="vitrin-gorsel" src="{root}{it["gorsel"]}" alt="{html.escape(it["alt"])}"></div>
+<div class="col-lg-6 order-1 order-lg-2"><a class="vitrin-gorsel-link" href="{root}{it["href"]}" aria-label="{html.escape(it["baslik"])} - detay sayfası"><img class="vitrin-gorsel" src="{root}{it["gorsel"]}" alt="{html.escape(it["alt"])}"></a></div>
 </div></div></div>''')
     return f'''<section class="vitrin" aria-roledescription="carousel" aria-label="Öne çıkan eser ve atölyeler">
 <h1 class="visually-hidden">{SITE["name"]} - {SITE["tagline"]}</h1>
