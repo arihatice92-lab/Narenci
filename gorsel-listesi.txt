@@ -18,7 +18,7 @@ eser-narenci-isigi.jpg
 eser-sarmal.jpg
 eser-seramik-kase.jpg
 
-İSTEĞE BAĞLI (yalnızca eser detay görselleri, 10 adet; yüklenmezse küçük resim gizlenir):
+İSTEĞE BAĞLI (yalnızca eser detay görselleri, 10 adet):
 eser-anka-detay.jpg
 eser-dalga-detay.jpg
 eser-denge-detay.jpg
