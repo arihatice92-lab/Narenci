@@ -63,9 +63,13 @@ def koleksiyon_sayfasi(kat, eserler):
 <script src="{{{{root}}}}assets/js/koleksiyon.js"></script>'''
     return {"title": f"{ad} Koleksiyonu | {{{{name}}}}", "description": f"Narenci galerisinde sergilenen {ad.lower()} eserleri."}, govde
 
-def galeri(gorsel, alt, alt2):
+def galeri(gorsel, alt, alt2=None):
+    """alt2 verilirse ikinci (detay) küçük resim de gösterilir; atölyelerde yalnızca tek görsel vardır."""
+    ana = f'<div class="galeri-ana"><img id="galeri-ana" src="{{{{root}}}}{gorsel}.jpg" alt="{esc(alt)}"></div>'
+    if not alt2:
+        return f'<div class="galeri">{ana}</div>'
     return f'''<div class="galeri">
-<div class="galeri-ana"><img id="galeri-ana" src="{{{{root}}}}{gorsel}.jpg" alt="{esc(alt)}"></div>
+{ana}
 <div class="galeri-kucuk" role="group" aria-label="Görseller">
 <button type="button" class="galeri-dugme aktif" data-src="{{{{root}}}}{gorsel}.jpg" data-alt="{esc(alt)}" aria-pressed="true"><img src="{{{{root}}}}{gorsel}.jpg" alt="Genel görünüm"></button>
 <button type="button" class="galeri-dugme" data-src="{{{{root}}}}{gorsel}-detay.jpg" data-alt="{esc(alt2)}" aria-pressed="false"><img src="{{{{root}}}}{gorsel}-detay.jpg" alt="Yakından detay"></button>
@@ -130,7 +134,7 @@ def atolye_detay(a, atolyeler):
     govde = banner(a["baslik"], [("Birimlerimiz", "atolyeler.html"), ("Atölyeler", "atolyeler.html")]) + f'''
 <section class="section-padding detay">
 <div class="container"><div class="row">
-<div class="col-lg-7">{galeri(a["gorsel"], a["alt"], a["baslik"] + " - atölye ortamı yakın görünüm")}</div>
+<div class="col-lg-7">{galeri(a["gorsel"], a["alt"])}</div>
 <div class="col-lg-5 detay-bilgi">
 <span class="section-kicker">{kat} atölyesi</span>
 <h2>{esc(a["baslik"])}</h2>

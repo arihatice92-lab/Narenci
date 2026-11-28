@@ -306,3 +306,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .vitrin-baslik-link{color:inherit;text-decoration:none}.vitrin-baslik-link:hover{color:var(--terrakota)}
 .vitrin-gorsel-link:hover .vitrin-gorsel{opacity:.93}
 img.gorsel-yok{visibility:hidden}
+.adres-link{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.adres-link:hover,.adres-link:focus-visible{color:var(--altin);text-decoration-thickness:2px}

@@ -99,37 +99,6 @@
   "alt": "Çarkta Seramik atölyesi"
  },
  {
-  "slug": "el-sekillendirme",
-  "kategori": "seramik",
-  "baslik": "El Şekillendirme ve Sırlama",
-  "seviye": "Başlangıç",
-  "sure": "6 hafta",
-  "takvim": "Pazar 11.00-14.00",
-  "ucret": 2600,
-  "kontenjan": 8,
-  "egitmen": "Ayşe Tunç",
-  "ozet": "Çark olmadan, elle seramik üretimi.",
-  "aciklama": [
-   "Plaka, bobin ve çimdik tekniklerini öğrenerek kendi tabak, kâse ve heykelsi formlarınızı üretirsiniz."
-  ],
-  "kazanim": [
-   "Plaka, bobin ve çimdik teknikleri",
-   "Yüzey süsleme ve kazıma",
-   "Sır uygulama"
-  ],
-  "program": [
-   "Çimdik tekniği",
-   "Bobin tekniği",
-   "Plaka tekniği",
-   "Yüzey süsleme",
-   "Sırlama",
-   "Teslim"
-  ],
-  "dahil": "Malzeme ve fırınlama dahil",
-  "gorsel": "assets/img/narenci/atolye-el-sekillendirme",
-  "alt": "El Şekillendirme ve Sırlama atölyesi"
- },
- {
   "slug": "portre-modelaj",
   "kategori": "heykel",
   "baslik": "Portre Modelajı",

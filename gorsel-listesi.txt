@@ -1,6 +1,5 @@
-ZORUNLU (ana görseller, 19 adet):
+ZORUNLU (ana görseller, 18 adet):
 atolye-carkta-seramik.jpg
-atolye-el-sekillendirme.jpg
 atolye-portre-modelaj.jpg
 atolye-suluboya-manzara.jpg
 atolye-tas-ve-metal.jpg
@@ -19,13 +18,7 @@ eser-narenci-isigi.jpg
 eser-sarmal.jpg
 eser-seramik-kase.jpg
 
-İSTEĞE BAĞLI (detay görselleri; yüklenmezse küçük resim gizlenir, 16 adet):
-atolye-carkta-seramik-detay.jpg
-atolye-el-sekillendirme-detay.jpg
-atolye-portre-modelaj-detay.jpg
-atolye-suluboya-manzara-detay.jpg
-atolye-tas-ve-metal-detay.jpg
-atolye-yagliboya-temelleri-detay.jpg
+İSTEĞE BAĞLI (yalnızca eser detay görselleri, 10 adet; yüklenmezse küçük resim gizlenir):
 eser-anka-detay.jpg
 eser-dalga-detay.jpg
 eser-denge-detay.jpg
