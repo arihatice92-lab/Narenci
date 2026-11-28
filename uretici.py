@@ -195,7 +195,7 @@ def sergi_salonu_sayfasi(sergiler, eserler):
 <h3>{esc(g["baslik"])}</h3><p class="sergi-tarih">{esc(g["dal"])} &middot; {esc(g["tarih"])}</p>
 {"".join(f"<p>{esc(p)}</p>" for p in [g["ozet"]] + g["aciklama"])}
 <p class="kisi-etiket">Sergilenen eserlerden</p><div class="sergi-kucukler">{kucukler}</div></div></div></article>''')
-    bilgi = [("Adres", "Alemdar Mah. Sanat Sk. No:12, İzmit / Kocaeli"), ("Saatler", "Salı - Pazar 10.00 - 19.00 (Pazartesi kapalı)"),
+    bilgi = [("Adres", "Alemdar Cad. No:12, Ömerağa Mah., İzmit / Kocaeli"), ("Saatler", "Salı - Pazar 10.00 - 19.00 (Pazartesi kapalı)"),
              ("Giriş", "Ücretsiz"), ("Alan", "220 m², 2 salon"), ("Erişim", "Asansör ve engelli rampası mevcut"), ("Grup ziyareti", "Okullar ve gruplar için randevu ile rehberli tur")]
     govde = banner("Sergi Salonu", [("Birimlerimiz", "atolyeler.html")]) + f'''
 <section class="section-padding"><div class="container">

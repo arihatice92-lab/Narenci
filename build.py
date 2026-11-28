@@ -16,7 +16,7 @@ SRC = ROOT / "src"
 SITE = {
     "name": "Narenci",                      # <-- platform adı tek yerden değişir
     "tagline": "Sanat Galerisi & Atölye Platformu",
-    "address": "Alemdar Mah. Sanat Sk. No:12, İzmit / Kocaeli",
+    "address": "Alemdar Cad. No:12, Ömerağa Mah., İzmit / Kocaeli",
     "phone": "+90 262 000 00 00",
     "phone_href": "+902620000000",
     "email": "iletisim@narenci.com",       # örnek adres: sitenin adına göre; gerçek alan adı alınırsa burada değişir
@@ -24,7 +24,7 @@ SITE = {
     "facebook": "https://www.facebook.com/narenci.galeri",
     "twitter": "https://x.com/narencigaleri",
     "youtube": "https://www.youtube.com/@narencigaleri",
-    "map_q": "Alemdar Mahallesi, İzmit, Kocaeli",   # harita bu yeri işaretler (Google'ın bulabileceği gerçek bir yer/adres olmalı)
+    "map_q": "Alemdar Caddesi, Ömerağa Mahallesi, İzmit, Kocaeli",   # harita bu yeri (sokağı) gösterir; Google'ın bulabileceği gerçek bir yer olmalı
     "year": "2026",
     "designer": "Hatice ARI",                    # <-- kendi adınla değiştir
     "student_no": "241307071",                # <-- kendi numaranla değiştir
