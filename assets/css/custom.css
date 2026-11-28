@@ -305,3 +305,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .vitrin-gorsel-link{display:block}.vitrin-gorsel-link:focus-visible,.vitrin-baslik-link:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
 .vitrin-baslik-link{color:inherit;text-decoration:none}.vitrin-baslik-link:hover{color:var(--terrakota)}
 .vitrin-gorsel-link:hover .vitrin-gorsel{opacity:.93}
+img.gorsel-yok{visibility:hidden}

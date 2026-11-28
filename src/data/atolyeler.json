@@ -30,8 +30,8 @@
    "Değerlendirme ve mini sergi"
   ],
   "dahil": "Boya, fırça ve tuval dahil",
-  "gorsel": "assets/img/narenci/atolye-resim",
-  "alt": "Tuval ve palet bulunan resim atölyesi"
+  "gorsel": "assets/img/narenci/atolye-yagliboya-temelleri",
+  "alt": "Yağlıboya Temelleri atölyesi"
  },
  {
   "slug": "suluboya-manzara",
@@ -61,8 +61,8 @@
    "Final çalışma"
   ],
   "dahil": "Kağıt dahil, boya öğrenciye ait",
-  "gorsel": "assets/img/narenci/atolye-resim",
-  "alt": "Tuval ve palet bulunan resim atölyesi"
+  "gorsel": "assets/img/narenci/atolye-suluboya-manzara",
+  "alt": "Suluboya ile Manzara atölyesi"
  },
  {
   "slug": "carkta-seramik",
@@ -95,8 +95,8 @@
    "Teslim ve değerlendirme"
   ],
   "dahil": "Kil, sır ve fırınlama dahil",
-  "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran el yapımı seramik vazolar"
+  "gorsel": "assets/img/narenci/atolye-carkta-seramik",
+  "alt": "Çarkta Seramik atölyesi"
  },
  {
   "slug": "el-sekillendirme",
@@ -126,8 +126,8 @@
    "Teslim"
   ],
   "dahil": "Malzeme ve fırınlama dahil",
-  "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran el yapımı seramik vazolar"
+  "gorsel": "assets/img/narenci/atolye-el-sekillendirme",
+  "alt": "El Şekillendirme ve Sırlama atölyesi"
  },
  {
   "slug": "portre-modelaj",
@@ -157,8 +157,8 @@
    "Boşaltma ve teslim"
   ],
   "dahil": "Kil ve armatür dahil",
-  "gorsel": "assets/img/narenci/atolye-heykel",
-  "alt": "Kil portre ve modelaj aletleri olan atölye"
+  "gorsel": "assets/img/narenci/atolye-portre-modelaj",
+  "alt": "Portre Modelajı atölyesi"
  },
  {
   "slug": "tas-ve-metal",
@@ -193,7 +193,7 @@
    "Teslim ve sergi"
   ],
   "dahil": "Güvenlik ekipmanı ve malzeme dahil",
-  "gorsel": "assets/img/narenci/atolye-heykel",
-  "alt": "Kil portre ve modelaj aletleri olan atölye"
+  "gorsel": "assets/img/narenci/atolye-tas-ve-metal",
+  "alt": "Taş ve Metal Heykele Giriş atölyesi"
  }
 ]

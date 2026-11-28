@@ -13,11 +13,10 @@
   "eserler": [
    "seramik-kase",
    "kil-tabak",
-   "cini-tabak",
    "mat-caydanlik"
   ],
-  "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran seramik vazolar"
+  "gorsel": "assets/img/narenci/eser-seramik-kase",
+  "alt": "Seramik Kase - Anadolu Kilinden sergisinden bir eser"
  },
  {
   "slug": "isik-genc-sanatcilar",
@@ -35,7 +34,7 @@
    "mavi-saat"
   ],
   "gorsel": "assets/img/narenci/eser-narenci-isigi",
-  "alt": "Gün batımı manzarası tablosu"
+  "alt": "Narenci Işığı - Işık sergisinden bir eser"
  },
  {
   "slug": "kil-ve-tas",
@@ -55,6 +54,6 @@
    "sarmal"
   ],
   "gorsel": "assets/img/narenci/eser-anka",
-  "alt": "Kaide üzerinde bronz heykel"
+  "alt": "Anka - Kil ve Taş sergisinden bir eser"
  }
 ]

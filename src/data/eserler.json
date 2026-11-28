@@ -24,7 +24,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-narenci-isigi",
-  "alt": "Gün batımı manzarası yağlıboya tablo"
+  "alt": "Narenci Işığı, Elif Demirtaş - tuval üzerine yağlıboya"
  },
  {
   "slug": "mavi-saat",
@@ -51,7 +51,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-mavi-saat",
-  "alt": "Mavi tonlarda gece manzarası"
+  "alt": "Mavi Saat, Mert Aksoy - tuval üzerine akrilik"
  },
  {
   "slug": "kiyida-sabah",
@@ -78,7 +78,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-kiyida-sabah",
-  "alt": "Deniz kıyısında sabah suluboya"
+  "alt": "Kıyıda Sabah, Elif Demirtaş - kağıt üzerine suluboya"
  },
  {
   "slug": "seramik-kase",
@@ -105,7 +105,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-seramik-kase",
-  "alt": "Sırlı el yapımı seramik kase"
+  "alt": "Seramik Kase, Ayşe Tunç - stoneware, sırlı"
  },
  {
   "slug": "kil-tabak",
@@ -132,34 +132,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-kil-tabak",
-  "alt": "El yapımı kil tabak"
- },
- {
-  "slug": "cini-tabak",
-  "kategori": "seramik",
-  "baslik": "Çini Desenli Tabak",
-  "sanatci": "Ayşe Tunç",
-  "yil": 2025,
-  "teknik": "El boyaması sırlı seramik",
-  "olcu": "40 cm çap",
-  "fiyat": 5400,
-  "ozet": "Kobalt mavisi ve terrakota çini motifleriyle duvar tabağı.",
-  "aciklama": [
-   "Klasik çini motiflerinin sadeleştirilmiş yorumu olan tabak, duvara asılabilir ya da standıyla sergilenebilir.",
-   "Mavi ve terrakota tonlar, mekâna sıcak bir akış katar."
-  ],
-  "ozel": [
-   [
-    "Kullanım",
-    "Duvar tabağı (askı aparatı dahil)"
-   ],
-   [
-    "Bakım",
-    "Kuru bezle silin"
-   ]
-  ],
-  "gorsel": "assets/img/narenci/eser-cini-tabak",
-  "alt": "Çini desenli seramik tabak"
+  "alt": "Kil Tabak, Ayşe Tunç - pişmiş toprak"
  },
  {
   "slug": "mat-caydanlik",
@@ -186,7 +159,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-mat-caydanlik",
-  "alt": "Mat sırlı seramik çaydanlık"
+  "alt": "Mat Çaydanlık, Ayşe Tunç - mat sırlı porselen"
  },
  {
   "slug": "anka",
@@ -213,7 +186,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-anka",
-  "alt": "Soyut bronz anka heykeli"
+  "alt": "Anka, Burak Çınar - bronz"
  },
  {
   "slug": "denge",
@@ -240,7 +213,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-denge",
-  "alt": "Üst üste dengelenmiş taşlardan heykel"
+  "alt": "Denge, Burak Çınar - taş ve bronz"
  },
  {
   "slug": "dalga",
@@ -267,7 +240,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-dalga",
-  "alt": "Mermer dalga heykeli"
+  "alt": "Dalga, Derya Soylu - beyaz mermer"
  },
  {
   "slug": "sarmal",
@@ -294,6 +267,6 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-sarmal",
-  "alt": "Sarmal biçimli bronz heykel"
+  "alt": "Sarmal, Burak Çınar - bronz"
  }
 ]
