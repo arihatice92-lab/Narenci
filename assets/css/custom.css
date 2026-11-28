@@ -308,3 +308,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 img.gorsel-yok{visibility:hidden}
 .adres-link{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .adres-link:hover,.adres-link:focus-visible{color:var(--altin);text-decoration-thickness:2px}
+
+/* Klavye erişimi: alt menüler odak alınca da açılır */
+#navigation #main-menu ul li:focus-within > ul,
+#navigation #main-menu ul li ul li:focus-within > ul{opacity:1;visibility:visible;top:100%}
+#navigation #main-menu ul li ul li:focus-within > ul{top:0}
