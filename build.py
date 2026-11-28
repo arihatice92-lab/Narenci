@@ -24,7 +24,7 @@ SITE = {
     "facebook": "https://www.facebook.com/narenci.galeri",
     "twitter": "https://x.com/narencigaleri",
     "youtube": "https://www.youtube.com/@narencigaleri",
-    "map_q": "Alemdar Mah. Sanat Sk. No:12, İzmit / Kocaeli",   # harita bu adresi işaretler
+    "map_q": "Alemdar Mahallesi, İzmit, Kocaeli",   # harita bu yeri işaretler (Google'ın bulabileceği gerçek bir yer/adres olmalı)
     "year": "2026",
     "designer": "Hatice ARI",                    # <-- kendi adınla değiştir
     "student_no": "241307071",                # <-- kendi numaranla değiştir
@@ -49,7 +49,7 @@ AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","
 def tablo_satirlari(v, son=""):
     return "".join(f"<tr><th scope=\"row\">{html.escape(e)}</th><td>{son}{d:,}".replace(",", ".") + "</td></tr>" for e, d in zip(v["etiketler"], v["degerler"]))
 
-SITE["map_q_url"] = urllib.parse.quote(SITE["map_q"])
+SITE["map_q_url"] = urllib.parse.quote(SITE["map_q"], safe="")
 TUR_ETIKET = {"pdf": "PDF", "docx": "Word", "doc": "Word", "png": "Görsel", "jpg": "Görsel", "jpeg": "Görsel", "webp": "Görsel"}
 
 def ek_listesi(d, root):
