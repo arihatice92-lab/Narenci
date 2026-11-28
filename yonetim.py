@@ -49,7 +49,7 @@ def eser_satirlari():
     out = []
     for e in yukle("eserler.json"):
         kayit = {"baslik": e["baslik"], "sanatci": e["sanatci"], "kategori": e["kategori"], "yil": e["yil"], "teknik": e["teknik"], "olcu": e["olcu"], "fiyat": e["fiyat"], "aciklama": " ".join(e["aciklama"])}
-        out.append(f'<tr data-kayit="{_kayit(kayit)}" data-ad="{esc(e["baslik"] + " " + e["sanatci"])}"><td><img class="kucuk-resim" src="../{e["gorsel"]}.svg" alt=""></td>'
+        out.append(f'<tr data-kayit="{_kayit(kayit)}" data-ad="{esc(e["baslik"] + " " + e["sanatci"])}"><td><img class="kucuk-resim" src="../{e["gorsel"]}.jpg" alt=""></td>'
                    f'<td><strong>{esc(e["baslik"])}</strong><br><small>{esc(e["sanatci"])}, {e["yil"]}</small></td><td>{esc(e["kategori"].capitalize())}</td>'
                    f'<td>{tl(e["fiyat"])}</td><td><span class="rozet yesil">Satışta</span></td>{_eylem()}</tr>')
     return "\n".join(out)

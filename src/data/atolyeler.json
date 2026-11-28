@@ -31,7 +31,7 @@
   ],
   "dahil": "Boya, fırça ve tuval dahil",
   "gorsel": "assets/img/narenci/atolye-resim",
-  "alt": "Tuval ve palet bulunan resim atölyesi (örnek illüstrasyon)"
+  "alt": "Tuval ve palet bulunan resim atölyesi"
  },
  {
   "slug": "suluboya-manzara",
@@ -62,7 +62,7 @@
   ],
   "dahil": "Kağıt dahil, boya öğrenciye ait",
   "gorsel": "assets/img/narenci/atolye-resim",
-  "alt": "Tuval ve palet bulunan resim atölyesi (örnek illüstrasyon)"
+  "alt": "Tuval ve palet bulunan resim atölyesi"
  },
  {
   "slug": "carkta-seramik",
@@ -73,7 +73,7 @@
   "takvim": "Perşembe 18.30-21.30",
   "ucret": 3200,
   "kontenjan": 8,
-  "egitmen": "Selin Yurt",
+  "egitmen": "Ayşe Tunç",
   "ozet": "Kili tanıyın, çarkta ilk vazonuzu şekillendirin.",
   "aciklama": [
    "Kili merkezleme, kaldırma ve şekillendirme adımlarını küçük grup içinde uygulamalı olarak öğrenirsiniz. Malzeme ve fırınlama ücrete dahildir."
@@ -96,7 +96,7 @@
   ],
   "dahil": "Kil, sır ve fırınlama dahil",
   "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran el yapımı seramik vazolar (örnek illüstrasyon)"
+  "alt": "Rafta duran el yapımı seramik vazolar"
  },
  {
   "slug": "el-sekillendirme",
@@ -127,7 +127,7 @@
   ],
   "dahil": "Malzeme ve fırınlama dahil",
   "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran el yapımı seramik vazolar (örnek illüstrasyon)"
+  "alt": "Rafta duran el yapımı seramik vazolar"
  },
  {
   "slug": "portre-modelaj",
@@ -138,7 +138,7 @@
   "takvim": "Cumartesi 14.00-17.00",
   "ucret": 3000,
   "kontenjan": 8,
-  "egitmen": "Can Erdem",
+  "egitmen": "Burak Çınar",
   "ozet": "Kil ile insan başı oranları ve ifade.",
   "aciklama": [
    "Canlı model eşliğinde kafa yapısı, oranlar ve ifade çalışılır. Atölye sonunda kil portre pişirilmek üzere hazırlanır."
@@ -158,7 +158,7 @@
   ],
   "dahil": "Kil ve armatür dahil",
   "gorsel": "assets/img/narenci/atolye-heykel",
-  "alt": "Kil portre ve modelaj aletleri olan atölye (örnek illüstrasyon)"
+  "alt": "Kil portre ve modelaj aletleri olan atölye"
  },
  {
   "slug": "tas-ve-metal",
@@ -194,6 +194,6 @@
   ],
   "dahil": "Güvenlik ekipmanı ve malzeme dahil",
   "gorsel": "assets/img/narenci/atolye-heykel",
-  "alt": "Kil portre ve modelaj aletleri olan atölye (örnek illüstrasyon)"
+  "alt": "Kil portre ve modelaj aletleri olan atölye"
  }
 ]

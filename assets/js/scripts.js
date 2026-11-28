@@ -100,8 +100,11 @@ Version      : 1.0
 				
 })(jQuery);
 
-
-
-
-  
-
+/* Görsel yedeği: bir .jpg henüz yüklenmediyse aynı adlı .svg gösterilir */
+document.addEventListener('error', function (e) {
+	var img = e.target;
+	if (img && img.tagName === 'IMG' && /\.jpg(\?.*)?$/i.test(img.src) && !img.dataset.yedek) {
+		img.dataset.yedek = '1';
+		img.src = img.src.replace(/\.jpg(\?.*)?$/i, '.svg');
+	}
+}, true);

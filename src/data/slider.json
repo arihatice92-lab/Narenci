@@ -6,8 +6,8 @@
     "ozellikler": [["Teknik", "Tuval üzerine yağlıboya"], ["Ölçü", "90 × 70 cm"], ["Ücret", "18.500 ₺"]],
     "href": "eser-narenci-isigi.html",
     "buton": "Eser Detayı",
-    "gorsel": "assets/img/narenci/eser-tablo.svg",
-    "alt": "Gün batımı manzarasını gösteren çerçeveli yağlıboya tablo (örnek illüstrasyon)"
+    "gorsel": "assets/img/narenci/eser-tablo.jpg",
+    "alt": "Gün batımı manzarasını gösteren çerçeveli yağlıboya tablo"
   },
   {
     "tur": "Atölye",
@@ -16,8 +16,8 @@
     "ozellikler": [["Süre", "8 hafta"], ["Seviye", "Başlangıç"], ["Ücret", "3.200 ₺"]],
     "href": "atolye-carkta-seramik.html",
     "buton": "Atölye Detayı",
-    "gorsel": "assets/img/narenci/atolye-seramik.svg",
-    "alt": "Rafta duran el yapımı seramik vazolar (örnek illüstrasyon)"
+    "gorsel": "assets/img/narenci/atolye-seramik.jpg",
+    "alt": "Rafta duran el yapımı seramik vazolar"
   },
   {
     "tur": "Öne Çıkan Eser",
@@ -26,7 +26,7 @@
     "ozellikler": [["Malzeme", "Bronz"], ["Yükseklik", "45 cm"], ["Ücret", "32.000 ₺"]],
     "href": "eser-anka.html",
     "buton": "Eser Detayı",
-    "gorsel": "assets/img/narenci/heykel.svg",
-    "alt": "Kaide üzerinde duran soyut bronz heykel (örnek illüstrasyon)"
+    "gorsel": "assets/img/narenci/heykel.jpg",
+    "alt": "Kaide üzerinde duran soyut bronz heykel"
   }
 ]

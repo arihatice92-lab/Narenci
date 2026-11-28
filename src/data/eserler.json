@@ -24,7 +24,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-narenci-isigi",
-  "alt": "Gün batımı manzarası yağlıboya tablo (örnek illüstrasyon)"
+  "alt": "Gün batımı manzarası yağlıboya tablo"
  },
  {
   "slug": "mavi-saat",
@@ -51,34 +51,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-mavi-saat",
-  "alt": "Mavi tonlarda gece manzarası (örnek illüstrasyon)"
- },
- {
-  "slug": "zeytin-bahcesi",
-  "kategori": "resim",
-  "baslik": "Zeytin Bahçesi",
-  "sanatci": "Zeynep Kaya",
-  "yil": 2025,
-  "teknik": "Tuval üzerine yağlıboya",
-  "olcu": "100 × 70 cm",
-  "fiyat": 21000,
-  "ozet": "Ege'nin zeytin bahçelerinden esinlenen, sıcak ve dingin bir manzara.",
-  "aciklama": [
-   "Öğleden sonra ışığında sarıya çalan bir bahçe, yuvarlak ağaç kümeleriyle sadeleştirilmiş biçimde işlenmiştir.",
-   "Zeynep Kaya'nın 'Toprak ve Işık' serisinin bir parçasıdır."
-  ],
-  "ozel": [
-   [
-    "Çerçeve",
-    "Doğal meşe"
-   ],
-   [
-    "Sertifika",
-    "Sanatçı imzalı özgünlük belgesi"
-   ]
-  ],
-  "gorsel": "assets/img/narenci/eser-zeytin-bahcesi",
-  "alt": "Zeytin ağaçlarının bulunduğu bahçe tablosu (örnek illüstrasyon)"
+  "alt": "Mavi tonlarda gece manzarası"
  },
  {
   "slug": "kiyida-sabah",
@@ -105,67 +78,67 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-kiyida-sabah",
-  "alt": "Deniz kıyısında sabah suluboya (örnek illüstrasyon)"
+  "alt": "Deniz kıyısında sabah suluboya"
  },
  {
-  "slug": "nar-vazo",
+  "slug": "seramik-kase",
   "kategori": "seramik",
-  "baslik": "Nar Vazo",
-  "sanatci": "Selin Yurt",
+  "baslik": "Seramik Kase",
+  "sanatci": "Ayşe Tunç",
   "yil": 2026,
-  "teknik": "Stoneware, parlak sır",
-  "olcu": "32 cm yükseklik",
+  "teknik": "Stoneware, sırlı",
+  "olcu": "18 cm çap",
   "fiyat": 4800,
-  "ozet": "Nar biçiminden esinlenen, altın noktalarla bezeli kırmızı vazo.",
+  "ozet": "Sade formlu, el yapımı seramik kase.",
   "aciklama": [
-   "Çarkta şekillendirilen vazo, nar meyvesinin taç yapraklarını boyun kısmında taşır.",
-   "İkinci pişirimde uygulanan altın detaylar elle işlenmiştir."
+   "Çarkta şekillendirilen kase, yumuşak hatları ve sırlı yüzeyiyle günlük kullanıma uygundur.",
+   "Her parça elle işlendiği için küçük farklılıklar gösterebilir."
   ],
   "ozel": [
    [
     "Kullanım",
-    "Dekoratif, su geçirmez iç sır"
+    "Dekoratif ve servis, su geçirmez sır"
    ],
    [
     "Bakım",
     "Nemli bezle silin"
    ]
   ],
-  "gorsel": "assets/img/narenci/eser-nar-vazo",
-  "alt": "Nar biçimli kırmızı seramik vazo (örnek illüstrasyon)"
+  "gorsel": "assets/img/narenci/eser-seramik-kase",
+  "alt": "Sırlı el yapımı seramik kase"
  },
  {
-  "slug": "kil-comlek",
+  "slug": "kil-tabak",
   "kategori": "seramik",
-  "baslik": "Kulplu Çömlek",
+  "baslik": "Kil Tabak",
   "sanatci": "Ayşe Tunç",
   "yil": 2025,
   "teknik": "Pişmiş toprak",
-  "olcu": "28 cm yükseklik",
+  "olcu": "28 cm çap",
   "fiyat": 3600,
-  "ozet": "Geleneksel formlardan esinlenen, el yapımı kulplu çömlek.",
+  "ozet": "Geleneksel formlardan esinlenen, el yapımı kil tabak.",
   "aciklama": [
-   "Anadolu çömlekçiliğinin sade çizgilerini bugüne taşıyan çömlek, kazıma desenlerle süslenmiştir.",
+   "Anadolu çömlekçiliğinin sade çizgilerini bugüne taşıyan tabak, kazıma desenlerle süslenmiştir.",
    "Her parça el yapımı olduğu için küçük farklılıklar gösterebilir."
   ],
   "ozel": [
    [
     "Kullanım",
-    "Dekoratif ve kuru gıda saklama"
+    "Dekoratif ve servis"
    ],
    [
     "Bakım",
     "Sert deterjan kullanmayın"
    ]
   ],
-  "gorsel": "assets/img/narenci/eser-kil-comlek",
-  "alt": "Kulplu el yapımı kil çömlek (örnek illüstrasyon)"
+  "gorsel": "assets/img/narenci/eser-kil-tabak",
+  "alt": "El yapımı kil tabak"
  },
  {
   "slug": "cini-tabak",
   "kategori": "seramik",
   "baslik": "Çini Desenli Tabak",
-  "sanatci": "Selin Yurt",
+  "sanatci": "Ayşe Tunç",
   "yil": 2025,
   "teknik": "El boyaması sırlı seramik",
   "olcu": "40 cm çap",
@@ -186,20 +159,20 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-cini-tabak",
-  "alt": "Çini desenli seramik tabak (örnek illüstrasyon)"
+  "alt": "Çini desenli seramik tabak"
  },
  {
-  "slug": "mat-surahi",
+  "slug": "mat-caydanlik",
   "kategori": "seramik",
-  "baslik": "Mat Sürahi",
+  "baslik": "Mat Çaydanlık",
   "sanatci": "Ayşe Tunç",
   "yil": 2026,
   "teknik": "Mat sırlı porselen",
-  "olcu": "30 cm yükseklik",
+  "olcu": "22 cm yükseklik",
   "fiyat": 4100,
-  "ozet": "Mat beyaz yüzeyi ve koyu şeritleriyle minimal sürahi.",
+  "ozet": "Mat sırlı yüzeyi ve sade çizgileriyle minimal çaydanlık.",
   "aciklama": [
-   "İnce porselenden üretilen sürahi, mat sırı ve iki koyu şeridiyle sade bir duruş sergiler.",
+   "İnce porselenden üretilen çaydanlık, mat sırı ve dengeli formuyla sade bir duruş sergiler.",
    "Hem günlük kullanım hem de dekoratif amaçla tercih edilebilir."
   ],
   "ozel": [
@@ -212,14 +185,14 @@
     "Elde yıkama önerilir"
    ]
   ],
-  "gorsel": "assets/img/narenci/eser-mat-surahi",
-  "alt": "Mat beyaz seramik sürahi (örnek illüstrasyon)"
+  "gorsel": "assets/img/narenci/eser-mat-caydanlik",
+  "alt": "Mat sırlı seramik çaydanlık"
  },
  {
   "slug": "anka",
   "kategori": "heykel",
   "baslik": "Anka",
-  "sanatci": "Can Erdem",
+  "sanatci": "Burak Çınar",
   "yil": 2025,
   "teknik": "Bronz",
   "olcu": "45 cm yükseklik",
@@ -240,7 +213,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-anka",
-  "alt": "Soyut bronz anka heykeli (örnek illüstrasyon)"
+  "alt": "Soyut bronz anka heykeli"
  },
  {
   "slug": "denge",
@@ -267,7 +240,7 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-denge",
-  "alt": "Üst üste dengelenmiş taşlardan heykel (örnek illüstrasyon)"
+  "alt": "Üst üste dengelenmiş taşlardan heykel"
  },
  {
   "slug": "dalga",
@@ -294,13 +267,13 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-dalga",
-  "alt": "Mermer dalga heykeli (örnek illüstrasyon)"
+  "alt": "Mermer dalga heykeli"
  },
  {
   "slug": "sarmal",
   "kategori": "heykel",
   "baslik": "Sarmal",
-  "sanatci": "Can Erdem",
+  "sanatci": "Burak Çınar",
   "yil": 2024,
   "teknik": "Bronz",
   "olcu": "35 cm yükseklik",
@@ -321,6 +294,6 @@
    ]
   ],
   "gorsel": "assets/img/narenci/eser-sarmal",
-  "alt": "Sarmal biçimli bronz heykel (örnek illüstrasyon)"
+  "alt": "Sarmal biçimli bronz heykel"
  }
 ]

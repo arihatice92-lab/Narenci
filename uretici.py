@@ -24,7 +24,7 @@ def banner(baslik, yol):
 def eser_karti(e):
     return (f'<div class="col-lg-3 col-md-4 col-sm-6 urun-oge" data-ad="{esc(e["baslik"] + " " + e["sanatci"])}" data-fiyat="{e["fiyat"]}" data-sira="">'
             f'<a class="urun-kart" href="{{{{root}}}}eser-{e["slug"]}.html">'
-            f'<span class="urun-resim"><img src="{{{{root}}}}{e["gorsel"]}.svg" alt="{esc(e["alt"])}" loading="lazy"></span>'
+            f'<span class="urun-resim"><img src="{{{{root}}}}{e["gorsel"]}.jpg" alt="{esc(e["alt"])}" loading="lazy"></span>'
             f'<span class="urun-etiket">{KATEGORILER[e["kategori"]][0]}</span>'
             f'<span class="urun-ad">{esc(e["baslik"])}</span><span class="urun-alt">{esc(e["sanatci"])} &middot; {esc(e["olcu"])}</span>'
             f'<span class="urun-fiyat">{tl(e["fiyat"])}</span></a></div>')
@@ -32,7 +32,7 @@ def eser_karti(e):
 def atolye_karti(a):
     return (f'<div class="col-lg-4 col-md-6 urun-oge" data-kat="{a["kategori"]}" data-ad="{esc(a["baslik"])}" data-fiyat="{a["ucret"]}">'
             f'<a class="urun-kart" href="{{{{root}}}}atolye-{a["slug"]}.html">'
-            f'<span class="urun-resim"><img src="{{{{root}}}}{a["gorsel"]}.svg" alt="{esc(a["alt"])}" loading="lazy"></span>'
+            f'<span class="urun-resim"><img src="{{{{root}}}}{a["gorsel"]}.jpg" alt="{esc(a["alt"])}" loading="lazy"></span>'
             f'<span class="urun-etiket">{KATEGORILER[a["kategori"]][0]} atölyesi</span>'
             f'<span class="urun-ad">{esc(a["baslik"])}</span>'
             f'<span class="urun-alt">{esc(a["seviye"])} &middot; {esc(a["sure"])} &middot; {esc(a["egitmen"])}</span>'
@@ -65,10 +65,10 @@ def koleksiyon_sayfasi(kat, eserler):
 
 def galeri(gorsel, alt, alt2):
     return f'''<div class="galeri">
-<div class="galeri-ana"><img id="galeri-ana" src="{{{{root}}}}{gorsel}.svg" alt="{esc(alt)}"></div>
+<div class="galeri-ana"><img id="galeri-ana" src="{{{{root}}}}{gorsel}.jpg" alt="{esc(alt)}"></div>
 <div class="galeri-kucuk" role="group" aria-label="Görseller">
-<button type="button" class="galeri-dugme aktif" data-src="{{{{root}}}}{gorsel}.svg" data-alt="{esc(alt)}" aria-pressed="true"><img src="{{{{root}}}}{gorsel}.svg" alt="Genel görünüm"></button>
-<button type="button" class="galeri-dugme" data-src="{{{{root}}}}{gorsel}-detay.svg" data-alt="{esc(alt2)}" aria-pressed="false"><img src="{{{{root}}}}{gorsel}-detay.svg" alt="Yakından detay"></button>
+<button type="button" class="galeri-dugme aktif" data-src="{{{{root}}}}{gorsel}.jpg" data-alt="{esc(alt)}" aria-pressed="true"><img src="{{{{root}}}}{gorsel}.jpg" alt="Genel görünüm"></button>
+<button type="button" class="galeri-dugme" data-src="{{{{root}}}}{gorsel}-detay.jpg" data-alt="{esc(alt2)}" aria-pressed="false"><img src="{{{{root}}}}{gorsel}-detay.jpg" alt="Yakından detay"></button>
 </div></div>'''
 
 def ozellik_listesi(cift):
@@ -81,7 +81,7 @@ def eser_detay(e, eserler):
     govde = banner(e["baslik"], [("Ürünlerimiz", "resim.html"), (kat, f'{e["kategori"]}.html')]) + f'''
 <section class="section-padding detay">
 <div class="container"><div class="row">
-<div class="col-lg-7">{galeri(e["gorsel"], e["alt"], e["baslik"] + " - yakından detay görünümü (örnek illüstrasyon)")}</div>
+<div class="col-lg-7">{galeri(e["gorsel"], e["alt"], e["baslik"] + " - yakından detay görünümü")}</div>
 <div class="col-lg-5 detay-bilgi">
 <span class="section-kicker">{kat}</span>
 <h2>{esc(e["baslik"])}</h2>
@@ -130,7 +130,7 @@ def atolye_detay(a, atolyeler):
     govde = banner(a["baslik"], [("Birimlerimiz", "atolyeler.html"), ("Atölyeler", "atolyeler.html")]) + f'''
 <section class="section-padding detay">
 <div class="container"><div class="row">
-<div class="col-lg-7">{galeri(a["gorsel"], a["alt"], a["baslik"] + " - atölye ortamı yakın görünüm (örnek illüstrasyon)")}</div>
+<div class="col-lg-7">{galeri(a["gorsel"], a["alt"], a["baslik"] + " - atölye ortamı yakın görünüm")}</div>
 <div class="col-lg-5 detay-bilgi">
 <span class="section-kicker">{kat} atölyesi</span>
 <h2>{esc(a["baslik"])}</h2>
@@ -170,7 +170,7 @@ def egitmenler_sayfasi(egitmenler, atolyeler):
         liste = "".join(f'<li><a href="{{{{root}}}}atolye-{a["slug"]}.html">{esc(a["baslik"])}</a></li>' for a in verdigi)
         liste = f'<p class="kisi-etiket">Verdiği atölyeler</p><ul class="kisi-atolyeler">{liste}</ul>' if verdigi else '<p class="kisi-not">Bu dönem konuk sanatçı olarak seçili etkinliklerde yer alıyor.</p>'
         kartlar.append(f'''<div class="col-lg-4 col-md-6"><article class="kisi-kart">
-<img src="{{{{root}}}}assets/img/narenci/egitmen-{g["slug"]}.svg" alt="{esc(g["ad"])} (örnek görsel)" loading="lazy">
+<img src="{{{{root}}}}assets/img/narenci/egitmen-{g["slug"]}.jpg" alt="{esc(g["ad"])}" loading="lazy">
 <div class="kisi-govde"><span class="urun-etiket">{esc(g["brans"])}</span><h3>{esc(g["ad"])}</h3><p class="kisi-unvan">{esc(g["unvan"])} &middot; {esc(g["deneyim"])} deneyim</p>
 <p>{esc(g["bio"])}</p>{liste}</div></article></div>''')
     govde = banner("Eğitmenler", [("Birimlerimiz", "atolyeler.html")]) + f'''
@@ -184,9 +184,9 @@ def sergi_salonu_sayfasi(sergiler, eserler):
     renk = {"Devam ediyor": "devam", "Yakında": "yakinda", "Sona erdi": "bitti"}
     satirlar = []
     for g in sergiler:
-        kucukler = "".join(f'<a href="{{{{root}}}}eser-{s}.html"><img src="{{{{root}}}}{sozluk[s]["gorsel"]}.svg" alt="{esc(sozluk[s]["baslik"])}" title="{esc(sozluk[s]["baslik"])}" loading="lazy"></a>' for s in g["eserler"])
+        kucukler = "".join(f'<a href="{{{{root}}}}eser-{s}.html"><img src="{{{{root}}}}{sozluk[s]["gorsel"]}.jpg" alt="{esc(sozluk[s]["baslik"])}" title="{esc(sozluk[s]["baslik"])}" loading="lazy"></a>' for s in g["eserler"])
         satirlar.append(f'''<article class="sergi-satir"><div class="row align-items-center">
-<div class="col-lg-5"><img class="sergi-gorsel" src="{{{{root}}}}{g["gorsel"]}.svg" alt="{esc(g["alt"])}" loading="lazy"></div>
+<div class="col-lg-5"><img class="sergi-gorsel" src="{{{{root}}}}{g["gorsel"]}.jpg" alt="{esc(g["alt"])}" loading="lazy"></div>
 <div class="col-lg-7 sergi-metin"><span class="durum-rozet {renk[g["durum"]]}">{esc(g["durum"])}</span>
 <h3>{esc(g["baslik"])}</h3><p class="sergi-tarih">{esc(g["dal"])} &middot; {esc(g["tarih"])}</p>
 {"".join(f"<p>{esc(p)}</p>" for p in [g["ozet"]] + g["aciklama"])}

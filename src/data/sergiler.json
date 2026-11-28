@@ -11,13 +11,13 @@
    "Sergide yer alan eserlerin bir bölümü satışa açıktır."
   ],
   "eserler": [
-   "nar-vazo",
-   "kil-comlek",
+   "seramik-kase",
+   "kil-tabak",
    "cini-tabak",
-   "mat-surahi"
+   "mat-caydanlik"
   ],
   "gorsel": "assets/img/narenci/atolye-seramik",
-  "alt": "Rafta duran seramik vazolar (örnek illüstrasyon)"
+  "alt": "Rafta duran seramik vazolar"
  },
  {
   "slug": "isik-genc-sanatcilar",
@@ -35,7 +35,7 @@
    "mavi-saat"
   ],
   "gorsel": "assets/img/narenci/eser-narenci-isigi",
-  "alt": "Gün batımı manzarası tablosu (örnek illüstrasyon)"
+  "alt": "Gün batımı manzarası tablosu"
  },
  {
   "slug": "kil-ve-tas",
@@ -55,6 +55,6 @@
    "sarmal"
   ],
   "gorsel": "assets/img/narenci/eser-anka",
-  "alt": "Kaide üzerinde bronz heykel (örnek illüstrasyon)"
+  "alt": "Kaide üzerinde bronz heykel"
  }
 ]
